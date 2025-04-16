@@ -38,9 +38,25 @@ I found another Neo complex modification file
 https://github.com/pqrs-org/KE-complex_modifications/blob/main/public/json/neo_layouts_based_on_abc_extended_layout.json
 
 With the description:
-
+```
 Rules for the [Neo2 keyboard layout](http://neo-layout.org/).
 
 These modifications provide better shortcut support. However, due to using the ABC Extended layout, not all keys are implemented. Layer 5 and 6 are also missing, so in order to use those the other Neo2 modifications need to also enabled.
 
 Both modification sets can be enabled at the same time, by changing the layout between ABC Extended and the corresponding Neo layout.
+```
+
+For me those new rules are only activating when I activate the "ABC - Extended" Keyboard layout, which seems to be a US layout for ANSI type keyboards. Those rules add the extra layers of Neo to that keyboard.
+
+I can't get the extra rules to work with Neo, Bone or Noted Layouts.
+
+Probably because
+
+```
+"input_sources": [
+                {
+                  "input_source_id": "^com\\.apple\\.keylayout\\.USExtended$"
+                }
+```
+
+restricts the input source to the single layout.
