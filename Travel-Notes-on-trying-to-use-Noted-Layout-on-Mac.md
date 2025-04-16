@@ -60,3 +60,5 @@ Probably because
 ```
 
 restricts the input source to the single layout.
+
+BUT the good news is: When activating the ABC Extended layout, the correct button activates the 3rd layer as I want with Noted! 
