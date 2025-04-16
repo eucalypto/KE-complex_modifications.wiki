@@ -38,6 +38,7 @@ I found another Neo complex modification file
 https://github.com/pqrs-org/KE-complex_modifications/blob/main/public/json/neo_layouts_based_on_abc_extended_layout.json
 
 With the description:
+
 Rules for the [Neo2 keyboard layout](http://neo-layout.org/).
 
 These modifications provide better shortcut support. However, due to using the ABC Extended layout, not all keys are implemented. Layer 5 and 6 are also missing, so in order to use those the other Neo2 modifications need to also enabled.
